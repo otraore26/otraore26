@@ -22,8 +22,7 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 | CompTIA CySA+ | ✅ Earned | Valid through 2028 |
 | CompTIA A+ | ✅ Earned | Valid through 2028 |
 | Splunk Core Certified User | ✅ Earned | Active |
-
-
+| RHCSA | ⏳ In Progress | Exam Scheduled – January 2027 |
 
 
 
